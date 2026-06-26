@@ -1,0 +1,45 @@
+*{
+    background-color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+i{
+    font-size: 15px;
+    font-weight: 10px;
+}
+
+h{
+    font-size: 15px;
+    font-family: Verdana, Tahoma, sans-serif;
+    font-weight: 10px;
+    position:absolute;
+    left:193px;
+    top: 65px;
+}
+
+h3{
+    color: whitesmoke;
+    background-color:rgb(40, 40, 63);
+    font-family:  Arial, sans-serif;
+    width:fit-content;
+    position:static;
+}
+
+img{
+    width: 160px;
+    height:auto;
+    border-radius: 80px;
+    position:relative;
+    bottom: 5px;
+    left:8px;
+    border-color: rgb(40, 40, 71);
+    border: 4px;
+    /* border-radius:12px; */
+}
+
+.contact{
+    font-size: 15px;
+    color: rgb(40, 40, 59);
+    position: absolute;
+    left: 500px;
+}
